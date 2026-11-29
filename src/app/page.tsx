@@ -27,6 +27,8 @@ export default function Home() {
         </a>
         <span className={styles.separator}>/</span>
         <Link href="/games">games</Link>
+        <span className={styles.separator}>/</span>
+        <a href="https://hotchocolate.advaitmarathe.com">hot chocolate</a>
       </nav>
     </main>
   );
